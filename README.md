@@ -13,3 +13,7 @@ nacti soubor seznam-zaku.xlsx
 vygeneruj nahodne rozdeleni zaku do skupin
 vypis to na obrazovku 
 
+dopln GUI kde:
+se bude vybirat soubor *.xlsx
+zadavat pocet zaku ve skupine
+aplikace se bude jmenovat "Rozddělování žáků do skupin" 
